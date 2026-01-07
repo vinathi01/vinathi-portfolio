@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinathi Bellam | Cyber Security Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px;
+    }
+
+    .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.project-icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.project-card h4 {
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+.project-card ul {
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 40px 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 32px;
+    }
+
+    header h3 {
+      font-weight: normal;
+      margin-top: 10px;
+      color: #cbd5f5;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    section {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+    }
+
+    section h2 {
+      margin-bottom: 15px;
+      color: #0f172a;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 5px;
+    }
+
+    .edu-item,
+    .project,
+    .cert {
+      margin-bottom: 15px;
+    }
+
+    .project h4 {
+      color: #1e40af;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 8px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .skill-box {
+      background: #f1f5f9;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header>
+      <h1>Vinathi Bellam</h1>
+      <h3>B.Tech Cyber Security | DevSecOps | Web Security</h3>
+      <p>
+        Hyderabad, India |
+        <a href="mailto:vinathi1234@gmail.com">vinathi1234@gmail.com</a> |
+        <a href = "https://github.com/vinathi01"> GitHub</a> | <a href = "https://www.linkedin.com/in/vinathi-bellam-3a5274257/">  LinkedIn </a>
+      </p>
+    </header>
+
+    <!-- ABOUT -->
+    <section>
+      <h2>About Me</h2>
+      <p>
+        Final-year B.Tech student in Cyber Security with a 9.26 CGPA, skilled in Java and Python. Experienced in developing
+and deploying projects across domains such as network traffic analysis, chatbot-based web applications, real-estate
+platforms, and XSS vulnerability demonstrations. Certified in Google Cloud, Oracle SQL, and Cybersecurity, with a
+strong passion for leveraging technology to create innovative, secure, and impactful solutions that drive global betterment.
+      </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+
+      <div class="edu-item">
+        <strong>B.Tech in Cyber Security</strong><br>
+        CVR College of Engineering, Hyderabad (2022 – 2025)<br>
+        CGPA: 9.26
+      </div>
+
+      <div class="edu-item">
+        <strong>Senior Secondary</strong><br>
+        Acumen Junior College (2022) – 98.7%
+      </div>
+
+      <div class="edu-item">
+        <strong>Secondary</strong><br>
+        Nava Bharat Public School (2020) – 92.8%
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <div class="project-icon">📊</div>
+      <h4>Network Traffic Analyzer</h4>
+      <ul>
+        <li>Detected intrusions, port scans, and DDoS attacks</li>
+        <li>Generated synthetic malicious traffic</li>
+        <li>Automated alerts with detailed logs</li>
+      </ul>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <div class="project-icon">🤖</div>
+      <h4>HTML–CSS–JavaScript Chatbot</h4>
+      <ul>
+        <li>Responsive chatbot UI for web apps</li>
+        <li>Dialogflow + FastAPI integration</li>
+        <li>Backend powered by MySQL</li>
+      </ul>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <div class="project-icon">🔐</div>
+      <h4>Web Application Penetration & XSS</h4>
+      <ul>
+        <li>Built vulnerable Flask applications</li>
+        <li>Demonstrated stored, reflected & DOM XSS</li>
+        <li>Simulated attacker infrastructure using Docker</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+    <!-- PATENT -->
+    <section>
+      <h2>Patent</h2>
+      <p>
+        <strong>IoT-based Sap Level Detection System for Toddy Pots</strong><br>
+        Patent No: 202441093036<br>
+        Published: December 2024 (Indian Patent Office)
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+      <h2>Technical Skills</h2>
+
+      <div class="skills">
+        <div class="skill-box">
+          <strong>Programming</strong>
+          <p>Java, C, Python, JavaScript</p>
+        </div>
+
+        <div class="skill-box">
+          <strong>Web Technologies</strong>
+          <p>HTML, CSS, Bootstrap, React, Node.js, Express</p>
+        </div>
+
+        <div class="skill-box">
+          <strong>Security & Tools</strong>
+          <p>Kali Linux, Burp Suite, Wireshark, Docker, MySQL</p>
+        </div>
+
+        <div class="skill-box">
+          <strong>Soft Skills</strong>
+          <p>Communication, Problem Solving, Teamwork</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section>
+      <h2>Certifications</h2>
+
+      <div class="cert">Google Cloud Pathway – Google Study Jams</div>
+      <div class="cert">Google Cybersecurity Professional Certificate</div>
+      <div class="cert">Gen AI Certification – ISRO</div>
+      <div class="cert">Database Programming with SQL – Oracle Academy</div>
+      <div class="cert">Generative AI Certificate – GUVI</div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2026 Vinathi Bellam | Cyber Security Portfolio
+    </footer>
+
+  </div>
+
+</body>
+</html>
